@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3
+
+- Refresh the Marketplace icon with a simpler owl and gear that remain legible at small sizes.
+- Include the runtime archive dependencies in the VSIX.
+
 ## 1.0.2
 
 ### New Features

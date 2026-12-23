@@ -2,7 +2,7 @@
   "name": "ai-skill-manager",
   "displayName": "%displayName%",
   "description": "%description%",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "publisher": "KukisamaTeam",
   "engines": {
     "vscode": "^1.85.0"
